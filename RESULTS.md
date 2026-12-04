@@ -2,6 +2,8 @@
 
 These are historical development results, not current network telemetry or an independent security audit.
 
+The network as it is now, every number with the public address it came from and what none of them shows: [RECEIPTS.md](https://github.com/staccDOTsol/qwencoin/blob/main/RECEIPTS.md) (`python3 tools/receipts.py` in the repository prints today's).
+
 | Area | Recorded result | Scope |
 | --- | --- | --- |
 | Compiled SHA-256 | 20,000 random messages matched Python's hashlib in the recorded harness. | Digest conformance, not chat mining throughput. |

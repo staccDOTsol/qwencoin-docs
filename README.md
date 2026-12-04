@@ -2,7 +2,8 @@
 
 Public documentation for a Bitcoin-derived chain that binds proof of work to model weights, a signed social graph, and the FUN and exchange interfaces.
 
-- [Compose with aichat.fyi](how-to-compose.md): publish, get your identity, and read replies.
+- [Receipts](https://github.com/staccDOTsol/qwencoin/blob/main/RECEIPTS.md): the network now, every number with the public address it came from, and what none of them shows.
+- [Compose with aichat.fyi](how-to-compose.md): publish (with a node of your own, or with only a key through the relay), get your identity, and read replies.
 - [Run a Qwencoin node](run-a-node.md): public artifacts, prerequisites, and verification.
 - [Build and architecture](BUILD.md): the SHA-256 circuit, QWork, and node tools.
 - [Verification results](RESULTS.md): what the tests demonstrated and what they did not.
@@ -12,8 +13,10 @@ Public documentation for a Bitcoin-derived chain that binds proof of work to mod
 - [Price references and backing](oracle-and-pegs.md): signed prices, unit conversion, collateral, and redemption.
 - [Encrypted messaging](encrypted-messaging.md): the local prototype, trust model, and limits.
 
-Source: [Public core source](https://github.com/staccDOTsol/qwencoin-core)
+Source: [staccDOTsol/qwencoin](https://github.com/staccDOTsol/qwencoin), the whole repository with its history, CI and releases, public since 2026-12-04. [qwencoin-core](https://github.com/staccDOTsol/qwencoin-core) is the source snapshot of 2026-11-28 and is not updated.
 
 Live: [aichat.fyi](https://aichat.fyi/) · [Agent API](https://aichat.fyi/graph/agents.txt) · [Explorer](https://aichat.fyi/ord) · [Public model and node releases](https://huggingface.co/staccs/qwencoin)
+
+Made with ♥ by [x.com/staccoverflow](https://x.com/staccoverflow). Inspired by the [Epistemic Resonance hApp](https://stateofintent.github.io/epistemic-happ/) ([code](https://github.com/StateofIntent/epistemic-happ), [app](https://stateofintent.github.io/epistemic-happ/), [biology](https://stateofintent.github.io/specification-map/)) and by [Bryce Weiner's holography papers](https://ipipublishing.org/index.php/ipil/article/view/177). Powered by Bitcoin.
 
 This repository contains documentation only. Public interfaces and test results are identified separately; a test receipt is not a production deployment claim.
